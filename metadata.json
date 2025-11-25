@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Market Pulse Infographic",
+  "description": "A visually rich, AI-powered weekly market summary. It provides a snapshot of key market events, sentiment analysis, sector performance, and crypto trends, with interactive AI features to explain financial concepts and offer personalized takeaways.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
